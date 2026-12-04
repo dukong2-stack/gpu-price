@@ -831,11 +831,10 @@
   "runpod|H100 PCIe|secure": 2.89,
   "runpod|H100 SXM|community": 2.69,
   "runpod|H100 SXM|secure": 4.39,
-  "vast|A100 PCIE|median": 0.6444,
-  "vast|A100 SXM4|median": 0.7342,
-  "vast|A100X|median": 0.8689,
-  "vast|H100 NVL|median": 3.603,
-  "vast|H100 PCIE|median": 2.2689,
-  "vast|H100 SXM|median": 3.0012
+  "vast|A100 PCIE|median": 0.7534,
+  "vast|A100 SXM4|median": 0.6956,
+  "vast|H100 NVL|median": 3.8329,
+  "vast|H100 PCIE|median": 2.535,
+  "vast|H100 SXM|median": 3.3337
  }
 }
